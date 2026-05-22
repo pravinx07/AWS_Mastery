@@ -29,7 +29,7 @@ async(req,res) => {
 
         await s3.send(command)
         const imageUrl =
-        `https://${process.env.AWS_BUCKET_NAME}.s3.${process.env.AWS_REGION}.amazonaws.com/${fileKey}`;
+        `https://${process.env.AWS_BUCKET_NAME}.s3.${process.env.AWS_REGION}.amazonaws.com/${filekey}`;
 
       res.status(200).json({
         success: true,
@@ -45,3 +45,6 @@ async(req,res) => {
         
     }
 })
+
+
+export default router;
